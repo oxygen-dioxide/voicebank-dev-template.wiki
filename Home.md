@@ -4,6 +4,9 @@
 3. git clone https://github.com/oxygen-dioxide/voicebank-dev-template
 4. Move all your files in your voicebank into the cloned repo folder
 
+For IME users, please turn off mode switching with Ctrl+Space:
+![image](https://github.com/redhat-developer/vscode-yaml/assets/54425948/2d154ffa-e405-4e5a-b91d-61d0cd3534cd)
+
 # Usage
 Open the folder with vscode, open character.yaml. 
 
